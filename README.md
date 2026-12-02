@@ -1,9 +1,5 @@
 # Languages
 
-This repository contains the localizations for the [Cloudburst project](https://github.com/CloudburstMC/Server).
+Cloudburst translations have moved to the [Cloudburst repository](https://github.com/CloudburstMC/Cloudburst). This repository is archived and remains available for historical reference.
 
-Guidelines
-----------------
-
-New translation strings can only be added to `en_US` via pull request.
-For any other languages, please use the [Crowdin website](https://translate.nukkitx.com).
+To contribute translations, visit [Weblate](https://translate.opencollab.dev/projects/cloudburst/).
